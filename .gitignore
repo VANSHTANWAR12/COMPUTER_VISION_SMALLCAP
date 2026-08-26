@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints
+.pytest_cache/
+
+# Datasets and Large Files
+data/
+features/
+datastore/
+coco-caption/
+*.zip
+*.tar
+*.gz
+*.hdf5
+
+# Logs and system files
+.agents/
+.gemini/
+*.log
